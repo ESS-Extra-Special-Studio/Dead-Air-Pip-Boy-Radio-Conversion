@@ -20,7 +20,7 @@ public final class PipDeadAirBootstrap {
             return;
         }
         registered = true;
-        DeadAirAPI.registerWalkieGuiOpener(
+        DeadAirAPI.registerRadioGuiOpener(
             stack -> stack.getItem() instanceof PipRadioItem,
             (hand, stack) -> {
                 openPipBoy(hand);
@@ -28,7 +28,7 @@ public final class PipDeadAirBootstrap {
             }
         );
         Dead_air_pip_boy_radio_conversion.LOGGER.info(
-            "Dead Air soft-integration ready (walkie GUI opener; Pip owns idle CRT)");
+            "Dead Air soft-integration ready (radio GUI opener; Pip owns idle CRT)");
     }
 
     public static void openPipBoy(InteractionHand hand) {

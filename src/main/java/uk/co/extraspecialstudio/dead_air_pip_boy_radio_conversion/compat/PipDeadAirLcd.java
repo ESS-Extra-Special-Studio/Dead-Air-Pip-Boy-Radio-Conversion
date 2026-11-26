@@ -7,11 +7,12 @@ import uk.co.extraspecialstudio.dead_air.audio.AudioManager;
 import uk.co.extraspecialstudio.dead_air.client.RadioLiveDisplay;
 import uk.co.extraspecialstudio.dead_air.radio.RadioStation;
 import uk.co.extraspecialstudio.dead_air.radio.StationRegistry;
-import uk.co.extraspecialstudio.dead_air.walkie.WalkieTalkieManager;
+import uk.co.extraspecialstudio.dead_air.client.RadioOverlay;
+import uk.co.extraspecialstudio.dead_air.radio.RadioManager;
+import uk.co.extraspecialstudio.dead_air.radio.RadioNbt;
 import uk.co.extraspecialstudio.dead_air_pip_boy_radio_conversion.Dead_air_pip_boy_radio_conversion;
 import uk.co.extraspecialstudio.dead_air_pip_boy_radio_conversion.PipRadioItem;
 import uk.co.extraspecialstudio.dead_air_pip_boy_radio_conversion.PipRadioSkin;
-import uk.co.extraspecialstudio.dead_air.client.WalkieTalkieOverlay;
 
 import org.jetbrains.annotations.Nullable;
 
@@ -74,17 +75,17 @@ public final class PipDeadAirLcd {
         if (mc == null || mc.player == null) {
             return false;
         }
-        var tag = uk.co.extraspecialstudio.dead_air.walkie.WalkieNbt.get(stack);
+        var tag = RadioNbt.get(stack);
         boolean on = tag == null || !tag.contains("DeadAirOn") || tag.getBoolean("DeadAirOn");
         if (!on) {
             return false;
         }
-        ResourceLocation stationId = WalkieTalkieManager.getTunedStationId(stack);
+        ResourceLocation stationId = RadioManager.getTunedStationId(stack);
         RadioStation station = stationId != null ? StationRegistry.getStation(stationId) : null;
         if (station == null) {
             return false;
         }
-        float signal = WalkieTalkieOverlay.calculateSignalStrengthForStation(mc, station);
+        float signal = RadioOverlay.calculateSignalStrengthForStation(mc, station);
         if (signal < 0.05f) {
             return false;
         }
