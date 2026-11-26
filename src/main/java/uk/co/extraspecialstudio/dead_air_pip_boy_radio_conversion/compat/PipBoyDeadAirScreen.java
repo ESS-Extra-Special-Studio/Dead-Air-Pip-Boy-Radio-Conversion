@@ -17,7 +17,7 @@ import uk.co.extraspecialstudio.extraspecial.esc.ui.EscRect;
 import uk.co.extraspecialstudio.extraspecial.esc.ui.EscTabBar;
 
 /**
- * Dead Air-backed Pip-Boy: embeds walkie tuning on the RADIO tab.
+ * Dead Air-backed Pip-Boy: embeds radio tuning on the RADIO tab.
  * Only loaded when Dead Air is present.
  */
 public class PipBoyDeadAirScreen extends RadioTuningScreen implements PipBoyGui {

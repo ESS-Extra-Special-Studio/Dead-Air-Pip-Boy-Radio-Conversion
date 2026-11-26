@@ -1,6 +1,6 @@
 package uk.co.extraspecialstudio.dead_air_pip_boy_radio_conversion;
 
-/** Local radio tier (mirrors Dead Air walkie T1/T2 without importing Dead Air). */
+/** Local radio tier (mirrors Dead Air radio T1/T2 without importing Dead Air). */
 public enum PipRadioTier {
     T1,
     T2;
