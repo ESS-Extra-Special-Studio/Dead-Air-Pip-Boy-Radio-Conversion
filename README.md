@@ -58,7 +58,7 @@ Companion mods can later fill PipBoyScreen tabs:
 | **SPECIAL** | Skills / SPECIAL-style window (future skills companion — not started) |
 | **INV** | Inventory / craft mirror (future — not started) |
 
-Hook pattern: open `PipBoyScreen`, call `setTab(PipBoyTab.…)`, or register content via a future API. Stock Dead Air radios stay on `WalkieTalkieTuningScreen`.
+Hook pattern: open `PipBoyScreen`, call `setTab(PipBoyTab.…)`, or register content via a future API. Stock Dead Air radios stay on `RadioTuningScreen`.
 
 ## Branding
 

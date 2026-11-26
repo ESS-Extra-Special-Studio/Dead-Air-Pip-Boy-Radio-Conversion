@@ -188,10 +188,10 @@ Implemented in Dead Air `RadioLiveDisplay` (`0`, `±90`, `180`, `±270`).
 
 - **Shell:** `PipBoyScreen` — tabs `STAT | INV | MAP | RADIO | SPECIAL` via `EscTabBar.Style.falloutPip()`; default **STAT**.
 - **STAT:** `PipBoySilhouetteRenderer` (green walk-in-place player) + HP / LEVEL+XP footer.
-- **RADIO:** embeds Dead Air `WalkieTalkieTuningScreen` body (unchanged controls).
+- **RADIO:** embeds Dead Air `RadioTuningScreen` body (unchanged controls).
 - **INV / MAP / SPECIAL:** Coming soon stubs.
 - **Wrist LCD idle:** silhouette via `RadioLiveDisplay.setIdlePainter` (Pip liveIds only).
-- **Wrist LCD listening:** existing `paintHud` (NOW PLAYING path). T2 walkie unchanged.
+- **Wrist LCD listening:** existing `paintHud` (NOW PLAYING path). T2 radio unchanged.
 - **CRT helpers:** ESC `EscFalloutDraw` / `EscUiStyle.falloutPip()`.
 
 ---

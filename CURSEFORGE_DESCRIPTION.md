@@ -60,7 +60,7 @@ L = leather, R = redstone, N = Static Note (Dead Air)
 
 Hold a Pip and press **N** (default Dead Air tune key) or right-click to open the PipBoyScreen. Raise animation brings the wrist unit toward the camera.
 
-With Dead Air: use the **RADIO** tab like a stock walkie — dial, stations, Ping Location; on T2, Link/Unlink a Signal-Upgraded tower.
+With Dead Air: use the **RADIO** tab like a stock radio — dial, stations, Ping Location; on T2, Link/Unlink a Signal-Upgraded tower.
 
 ### Dependencies
 
