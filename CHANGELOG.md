@@ -1,4 +1,8 @@
-﻿# Changelog
+Pip-Boy Radio Conversion 1.0.2
+Changed:
+Dead Air soft-integration uses RadioTuningScreen and registerRadioGuiOpener (radio naming; matches Dead Air 3.0.4+).
+
+# Changelog
 
 ## 1.0.1
 
